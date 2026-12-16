@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Space Shooter</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="game-shell">
+    <header><h1>SPACE SHOOTER</h1><p>Defend the galaxy!</p></header>
+    <div class="hud"><span id="score">Score: 0</span><span id="status">Ready</span></div>
+    <div class="game-area">
+      <canvas id="game" width="960" height="540" aria-label="Space Shooter game area"></canvas>
+      <div id="overlay" class="overlay">
+        <div class="panel"><h2 id="overlay-title">Ready to launch?</h2><p id="overlay-message">Move with ← → or A / D. Press Space to shoot. Avoid enemy ships!</p><button id="start-button" type="button">Start Game</button></div>
+      </div>
+    </div>
+    <p class="instructions">Move: <strong>← →</strong> or <strong>A / D</strong> &nbsp; | &nbsp; Shoot: <strong>Space</strong> &nbsp; | &nbsp; Restart: <strong>Start Game</strong> after game over</p>
+  </main>
+</body>
+</html>
